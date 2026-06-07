@@ -1,0 +1,8 @@
+node_modules
+.next
+coverage
+.vercel
+.env*
+*.log
+*.tsbuildinfo
+.DS_Store
